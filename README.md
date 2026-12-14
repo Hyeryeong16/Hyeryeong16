@@ -1,69 +1,29 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Biomedical AI &amp; Healthcare Data" />
-</p>
+<p align="center"><img src="assets/heather/intro.png" width="100%" alt="Heather · 의료 데이터 분석과 인공지능"></p>
 
-## About Me
+<p align="center">생명과학을 전공하고 임상 데이터와 의료 영상을 분석합니다.<br>모델이 어떤 환자를 놓치는지 살피고, 예측 근거를 확인할 수 있는 도구를 만듭니다.</p>
 
-I'm Heather, a life sciences graduate building skills in healthcare data analysis and AI development.
-I work with clinical and imaging data, with a focus on careful preprocessing, model evaluation, and interpretable predictions.
+<p align="center"><a href="https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model"><img src="assets/heather/heartlink.png" width="100%" alt="HeartLink · 심부전 환자의 30일 비계획 재입원 위험 예측"></a><br><a href="https://github.com/Hyeryeong16/CXR-Insight"><img src="assets/heather/cxr.png" width="50%" alt="CXR-Insight · 흉부 엑스레이 다중 소견 분석"></a><a href="https://github.com/Hyeryeong16/checkup-prep"><img src="assets/heather/checkup.png" width="50%" alt="Checkup Prep · 건강검진 준비 일정과 체크리스트 생성"></a></p>
 
-## Interests
+<details>
+<summary><strong>프로젝트별로 맡은 일</strong></summary>
 
-Clinical Data · Healthcare AI · Medical Imaging · XAI · CDSS
+**HeartLink** · 심부전 환자의 퇴원 후 30일 이내 비계획 재입원 예측
 
-## Tech Stack
+과거 입원 이력을 포함했을 때 반복 입원 환자의 재입원을 얼마나 더 포착하는지 비교했습니다. 환자별 예측 확률과 SHAP 기여도를 제공하는 API를 개발했습니다.
 
-**Language & Data**
+[모델 평가](https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model/final_model) · [예측 API](https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model/model_api)
 
-![Python](assets/python.svg) ![SQL](assets/sql.svg) ![pandas](assets/pandas.svg) ![NumPy](assets/numpy.svg) ![PostgreSQL](assets/postgresql.svg)
+**[CXR-Insight](https://github.com/Hyeryeong16/CXR-Insight)** · 흉부 엑스레이 판독 보조
 
-**AI & ML**
+심비대·폐부종·흉수별로 임계값에 따른 오분류를 분석했습니다. 추론 코드에 Grad-CAM을 연결해 각 소견의 예측에 영향을 준 영역을 표시했습니다.
 
-![PyTorch](assets/pytorch.svg) ![scikit-learn](assets/scikit-learn.svg) ![TabPFN](assets/tabpfn.svg) ![SHAP](assets/shap.svg)
+**[Checkup Prep](https://github.com/Hyeryeong16/checkup-prep)** · 건강검진 준비 플래너
 
-**Development & Tools**
+병원 안내문을 검사 항목과 준비 시점별로 구조화했습니다. 여러 검사를 함께 선택할 때 중복되거나 충돌하는 안내를 정리하고, 131가지 조합으로 검증했습니다.
 
-![FastAPI](assets/fastapi.svg) ![Pydantic](assets/pydantic.svg) ![React](assets/react.svg) ![Streamlit](assets/streamlit.svg) ![Git](assets/git.svg) ![GitHub](assets/github.svg)
+</details>
 
-## Featured Projects
+<h3 align="center">기술 스택</h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,postgres,pytorch,sklearn,fastapi,react,git&amp;theme=light" alt="Python · PostgreSQL · PyTorch · scikit-learn · FastAPI · React · Git" width="330"></p>
 
-### [HeartLink](https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model)
-
-심부전 환자의 30일 재입원 위험 예측 및 맞춤형 추적 관리 지원 CDSS
-
-- **개인 기여:** 임상 변수 기반 모델 비교·평가, 예측 API 및 환자별 SHAP 설명 기능 개발
-- **핵심 구현:** MIMIC-IV 기반 최종 S5 모델의 72개 입력 변수, 확률 보정 및 예측·설명 API 재현성 검증
-- **Tech:** Python · TabPFN · scikit-learn · SHAP · FastAPI · Pydantic
-
-[Model & evaluation](https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model/final_model) · [Prediction API](https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model/model_api)
-
-### [CXR-Insight](https://github.com/Hyeryeong16/CXR-Insight)
-
-흉부 X-ray 기반 다중 이상 소견 판독 보조 AI 서비스
-
-- **핵심 구현:** DenseNet121 기반 심비대·폐부종·흉수 예측, 소견별 Grad-CAM 및 결과 PDF 제공
-- **분석 역량:** 불확실 라벨 처리·클래스 불균형 비교, 소견별 임계값 분석 및 신뢰구간을 포함한 성능 평가
-- **Tech:** Python · PyTorch · scikit-learn · Streamlit · Grad-CAM
-
-[Training](https://github.com/Hyeryeong16/CXR-Insight/tree/main/training) · [Evaluation](https://github.com/Hyeryeong16/CXR-Insight/tree/main/evaluation)
-
-### [Checkup Prep Planner](https://github.com/Hyeryeong16/checkup-prep)
-
-건강검진 준비 일정 및 체크리스트 자동 생성 서비스
-
-- **핵심 구현:** 검진일·검사 항목·사용자 조건에 따른 준비 일정 생성 및 중복·충돌 안내 통합
-- **개발 역량:** 공개 안내문 수집·구조화 → PostgreSQL 구축 → FastAPI·React 연결
-- **Tech:** Python · PostgreSQL · FastAPI · Pydantic · React · Vite
-
-## Education & Training
-
-| Program | Institution | Period |
-| --- | --- | --- |
-| Applied Life Science — Graduated | 연세대학교 미래캠퍼스 | Mar 2019 – Feb 2024 |
-| Biomedical AI Training — In progress | 미래융합교육원 · 건양대학교병원 협력 | Jun 2026 – Dec 2026 (scheduled) |
-
-## Contact & Portfolio
-
-[Notion Portfolio](https://app.notion.com/p/Profile-3fc4dfd510d380ac9bd5d957f6af1af0) · [Velog](https://velog.io/@hryeong16/posts) · [Email](mailto:h04047686@gmail.com)
-
-<!-- Design: header generated with Capsule Render; static badges generated with badge-maker, the official Shields.io library. -->
+<p align="center"><a href="https://app.notion.com/p/Profile-3fc4dfd510d380ac9bd5d957f6af1af0"><strong>포트폴리오 ↗</strong></a>　·　<a href="https://velog.io/@hryeong16/posts"><strong>기술 블로그 ↗</strong></a>　·　<a href="mailto:h04047686@gmail.com"><strong>Email ↗</strong></a></p>
