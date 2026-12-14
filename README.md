@@ -1,9 +1,12 @@
-<p align="center"><img src="assets/heather/intro.png" width="100%" alt="Heather · 의료 데이터 분석과 인공지능"></p>
+<p align="center"><img src="assets/intro.png" width="100%" alt="Hyeryeong Lee · 의료 데이터 분석과 인공지능"></p>
 
 ### About Me
 
-생명과학을 전공하고 임상 데이터와 의료 영상을 분석합니다.  
-예측 모델이 놓친 환자들의 공통점을 살피고, 의료진이 예측 근거를 확인할 수 있는 도구를 만듭니다.
+안녕하세요. 생명과학을 전공하고 **의료 데이터 분석과 인공지능**을 공부하는 이혜령입니다.
+
+저는 예측 모델을 평가할 때 **어떤 환자를 놓쳤는지**에 주목합니다. 심부전 재입원 예측 프로젝트에서는 과거 입원 이력에 따라 모델이 놓친 환자들의 특성을 비교했습니다. 흉부 엑스레이 프로젝트에서는 소견별로 판정 기준을 바꾸며 오분류가 어떻게 달라지는지 분석했습니다.
+
+이런 분석을 바탕으로 의료진이 예측 결과의 근거와 한계를 이해하고 의사결정에 활용할 수 있도록 돕는 데이터 분석가가 되고 싶습니다.
 
 ### 주요 프로젝트
 
@@ -49,5 +52,14 @@
 
 <h3 align="center">기술 스택</h3>
 <p align="center"><img src="https://skillicons.dev/icons?i=py,postgres,pytorch,sklearn,fastapi,react,git&amp;theme=light" alt="Python · PostgreSQL · PyTorch · scikit-learn · FastAPI · React · Git" width="270"></p>
+
+### Education
+
+| 기간 | 교육기관 | 전공 및 교육과정 |
+| --- | --- | --- |
+| 2026.06 – 2026.12 | 미래융합교육원 · 건양대학교병원 협력 | 바이오메디컬 AI 교육과정 (수료 예정) |
+| 2019.03 – 2024.02 | 연세대학교 미래캠퍼스 | 생명과학 전공 · 학사 졸업 |
+
+<h3 align="center">연락처 및 포트폴리오</h3>
 
 <p align="center"><a href="https://app.notion.com/p/Profile-3fc4dfd510d380ac9bd5d957f6af1af0"><strong>포트폴리오 ↗</strong></a>　·　<a href="https://velog.io/@hryeong16/posts"><strong>기술 블로그 ↗</strong></a>　·　<a href="mailto:h04047686@gmail.com"><strong>이메일 ↗</strong></a></p>
