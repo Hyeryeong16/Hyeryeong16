@@ -1,8 +1,32 @@
 <p align="center"><img src="assets/heather/intro.png" width="100%" alt="Heather · 의료 데이터 분석과 인공지능"></p>
 
-<p align="center">생명과학을 전공하고 임상 데이터와 의료 영상을 분석합니다.<br>모델이 어떤 환자를 놓치는지 살피고, 예측 근거를 확인할 수 있는 도구를 만듭니다.</p>
+### About Me
 
-<p align="center"><a href="https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model"><img src="assets/heather/heartlink.png" width="100%" alt="HeartLink · 심부전 환자의 30일 비계획 재입원 위험 예측"></a><br><a href="https://github.com/Hyeryeong16/CXR-Insight"><img src="assets/heather/cxr.png" width="50%" alt="CXR-Insight · 흉부 엑스레이 다중 소견 분석"></a><a href="https://github.com/Hyeryeong16/checkup-prep"><img src="assets/heather/checkup.png" width="50%" alt="Checkup Prep · 건강검진 준비 일정과 체크리스트 생성"></a></p>
+생명과학을 전공하고 임상 데이터와 의료 영상을 분석합니다.  
+예측 모델이 놓친 환자들의 공통점을 살피고, 의료진이 예측 근거를 확인할 수 있는 도구를 만듭니다.
+
+### 주요 프로젝트
+
+<table>
+<tr>
+<td width="120" align="center"><a href="https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model"><img src="assets/thumbs/heart.png" width="104" alt="HeartLink 저장소"></a></td>
+<td valign="middle"><a href="https://github.com/chaeiiii/hf-readmission-cdss/tree/feature/readmission-model"><strong>HeartLink ↗</strong></a><br>
+심부전 환자의 퇴원 후 30일 이내 재입원 위험 예측과 추적 관리 지원<br>
+<code>Python</code> <code>TabPFN</code> <code>SHAP</code> <code>FastAPI</code></td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/Hyeryeong16/CXR-Insight"><img src="assets/thumbs/lungs.png" width="104" alt="CXR-Insight 저장소"></a></td>
+<td valign="middle"><a href="https://github.com/Hyeryeong16/CXR-Insight"><strong>CXR-Insight ↗</strong></a><br>
+흉부 엑스레이에서 심비대·폐부종·흉수 판독을 돕는 서비스<br>
+<code>PyTorch</code> <code>Grad-CAM</code> <code>Streamlit</code></td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/Hyeryeong16/checkup-prep"><img src="assets/thumbs/calendar.png" width="104" alt="Checkup Prep 저장소"></a></td>
+<td valign="middle"><a href="https://github.com/Hyeryeong16/checkup-prep"><strong>Checkup Prep ↗</strong></a><br>
+검사 항목과 검진일에 맞춰 준비 일정과 체크리스트를 만드는 서비스<br>
+<code>PostgreSQL</code> <code>FastAPI</code> <code>React</code></td>
+</tr>
+</table>
 
 <details>
 <summary><strong>프로젝트별로 맡은 일</strong></summary>
@@ -24,6 +48,6 @@
 </details>
 
 <h3 align="center">기술 스택</h3>
-<p align="center"><img src="https://skillicons.dev/icons?i=py,postgres,pytorch,sklearn,fastapi,react,git&amp;theme=light" alt="Python · PostgreSQL · PyTorch · scikit-learn · FastAPI · React · Git" width="330"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,postgres,pytorch,sklearn,fastapi,react,git&amp;theme=light" alt="Python · PostgreSQL · PyTorch · scikit-learn · FastAPI · React · Git" width="270"></p>
 
-<p align="center"><a href="https://app.notion.com/p/Profile-3fc4dfd510d380ac9bd5d957f6af1af0"><strong>포트폴리오 ↗</strong></a>　·　<a href="https://velog.io/@hryeong16/posts"><strong>기술 블로그 ↗</strong></a>　·　<a href="mailto:h04047686@gmail.com"><strong>Email ↗</strong></a></p>
+<p align="center"><a href="https://app.notion.com/p/Profile-3fc4dfd510d380ac9bd5d957f6af1af0"><strong>포트폴리오 ↗</strong></a>　·　<a href="https://velog.io/@hryeong16/posts"><strong>기술 블로그 ↗</strong></a>　·　<a href="mailto:h04047686@gmail.com"><strong>이메일 ↗</strong></a></p>
